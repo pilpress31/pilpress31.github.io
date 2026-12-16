@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger Mémoire vive</title>
+<meta name="description" content="Mémoire vive : enregistrez les souvenirs de vos grands-parents et transformez-les en histoires de famille.">
+<link rel="icon" href="../icone.png">
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:linear-gradient(160deg,#6E4527,#8B5E3C 55%,#A8744A); color:#FAF6F0;
+         font:17px/1.6 Georgia, "Times New Roman", serif; text-align:center; padding:24px; box-sizing:border-box; }
+  .carte { max-width:420px; }
+  img { width:120px; height:120px; border-radius:28px; box-shadow:0 8px 24px rgba(0,0,0,.35); }
+  h1 { margin:18px 0 4px; font-size:36px; }
+  p { color:#F3D7A8; font-style:italic; margin:0 0 28px; }
+  a.bouton { display:block; margin:12px 0; padding:14px 20px; border-radius:999px; background:#FAF6F0; color:#5C3A21;
+             text-decoration:none; font-family:system-ui, sans-serif; font-weight:600; font-size:17px; }
+  .bientot { display:block; margin:12px 0; padding:14px 20px; border-radius:999px; border:1px solid rgba(250,246,240,.5);
+             font-family:system-ui, sans-serif; font-size:15px; color:#F3D7A8; }
+  small { display:block; margin-top:28px; font-family:system-ui, sans-serif; }
+  small a { color:#F3D7A8; }
+</style>
+</head>
+<body>
+<div class="carte">
+  <img src="../icone.png" alt="Icône de Mémoire vive">
+  <h1>Mémoire vive</h1>
+  <p>Leur voix, leurs histoires, pour toujours dans la famille.</p>
+  <a class="bouton" id="android" href="https://play.google.com/store/apps/details?id=fr.memoirevive.memoire_vive">Télécharger sur Google Play</a>
+  <!-- Quand l'appli iPhone sera publiée : remplacer APP_STORE par le lien de l'App Store -->
+  <span class="bientot" id="iphone">Bientôt sur iPhone</span>
+  <small><a href="../">En savoir plus sur Mémoire vive</a></small>
+</div>
+<script>
+  // Envoie directement vers la bonne boutique selon le téléphone
+  var APP_STORE = "";
+  var ua = navigator.userAgent || "";
+  var estIphone = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (APP_STORE) {
+    var lien = document.createElement("a");
+    lien.className = "bouton"; lien.href = APP_STORE; lien.textContent = "Télécharger sur l'App Store";
+    document.getElementById("iphone").replaceWith(lien);
+  }
+  if (/Android/i.test(ua)) {
+    location.replace(document.getElementById("android").href);
+  } else if (estIphone && APP_STORE) {
+    location.replace(APP_STORE);
+  }
+</script>
+</body>
+</html>
