@@ -54,7 +54,7 @@
 
 <section id="confidentialite">
   <h2>Politique de confidentialité</h2>
-  <p class="note">Dernière mise à jour : 15 décembre 2026</p>
+  <p class="note">Dernière mise à jour : 19 décembre 2026</p>
 
   <p>Les souvenirs d'une famille sont précieux et personnels. Cette page explique quelles données Mémoire vive utilise, pourquoi, avec qui elles sont partagées et comment les supprimer.</p>
 
@@ -65,7 +65,7 @@
   <table>
     <tr><th>Donnée</th><th>Pourquoi</th></tr>
     <tr><td>Adresse e-mail</td><td>Se connecter avec un code envoyé par e-mail (pas de mot de passe).</td></tr>
-    <tr><td>Prénom (facultatif)</td><td>Signer les commentaires et les questions proposées à la famille.</td></tr>
+    <tr><td>Prénom</td><td>Signer les commentaires et les questions proposées à la famille, et les notifications qu'elle reçoit.</td></tr>
     <tr><td>Enregistrements audio</td><td>Garder la voix du conteur et la réécouter.</td></tr>
     <tr><td>Transcriptions et histoires</td><td>Afficher le texte des réponses, les histoires, la frise et le livre souvenir.</td></tr>
     <tr><td>Noms, lieux et dates cités dans les récits</td><td>Classer les histoires et les relier entre elles.</td></tr>
@@ -73,19 +73,22 @@
     <tr><td>Photos ajoutées aux histoires</td><td>Illustrer les histoires dans l'appli et dans le livre souvenir.</td></tr>
     <tr><td>Accord oral du conteur</td><td>Garder la preuve que le conteur accepte que ses souvenirs soient enregistrés pour sa famille.</td></tr>
     <tr><td>Commentaires et questions de la famille</td><td>Échanger autour des histoires et préparer les prochaines interviews.</td></tr>
+    <tr><td>Identifiant de notification du téléphone</td><td>Prévenir les membres de la famille d'un nouveau commentaire ou d'une nouvelle question, et envoyer au plus toutes les trois semaines un rappel quand aucune interview n'a été faite depuis longtemps. Les notifications se désactivent dans « Mon compte ».</td></tr>
     <tr><td>Achats (référence de la transaction)</td><td>Débloquer l'offre complète ou les suppléments, et éviter qu'un même achat soit compté deux fois.</td></tr>
   </table>
-  <p>L'appli utilise le micro uniquement pendant un enregistrement que vous lancez vous-même. Elle n'accède à vos photos que lorsque vous choisissez une image.</p>
+  <p>L'appli utilise le micro uniquement pendant un enregistrement que vous lancez vous-même, et l'appareil photo uniquement quand vous photographiez une image (par exemple un vieux cliché à raconter). Elle n'accède à vos photos que lorsque vous choisissez une image.</p>
   <p><strong>Pas de publicité, pas de revente.</strong> Mémoire vive ne contient aucune publicité, aucun traceur publicitaire, et ne vend ni ne loue vos données.</p>
 
   <h3>Qui peut voir vos données</h3>
-  <p>Les séances, histoires, photos et commentaires ne sont visibles que par les membres de votre famille dans l'appli, c'est-à-dire les personnes qui ont rejoint votre espace avec son code d'invitation. Rien n'est publié.</p>
+  <p>Les séances, histoires, photos et commentaires ne sont visibles que par les membres de votre famille dans l'appli, c'est-à-dire les personnes qui ont rejoint votre espace avec son code d'invitation. Rien n'est publié. Chaque membre voit le prénom des autres membres ; seule la personne qui a créé l'espace voit aussi leur adresse e-mail, pour savoir qui est qui, et peut retirer un membre de la famille.</p>
+  <p>Quand vous choisissez d'envoyer une histoire à un proche ou de sauvegarder la famille, c'est vous qui choisissez le destinataire ou l'endroit où le fichier est rangé.</p>
 
   <h3>Les services qui nous aident</h3>
   <ul>
     <li><strong>Supabase</strong> (hébergement en Europe) : comptes, base de données, enregistrements et photos.</li>
-    <li><strong>OpenAI</strong> : transcription des enregistrements et découpage en histoires. Les fichiers audio et les textes lui sont transmis uniquement pour ce traitement. D'après les conditions d'OpenAI pour son API, ils ne servent pas à entraîner ses modèles et sont conservés au plus 30 jours pour la sécurité.</li>
+    <li><strong>OpenAI</strong> : transcription des enregistrements, découpage en histoires et propositions de questions. L'appli vous demande votre accord avant le premier envoi. Les fichiers audio et les textes lui sont transmis uniquement pour ce traitement. D'après les conditions d'OpenAI pour son API, ils ne servent pas à entraîner ses modèles et sont conservés au plus 30 jours pour la sécurité.</li>
     <li><strong>Brevo</strong> : envoi des e-mails contenant le code de connexion.</li>
+    <li><strong>Google Firebase Cloud Messaging</strong> (et le service de notifications d'Apple sur iPhone) : acheminement des notifications. Seuls un identifiant du téléphone et le texte court de la notification sont transmis.</li>
     <li><strong>Google Play et Apple App Store</strong> : paiement des achats intégrés. Nous ne recevons jamais vos coordonnées bancaires.</li>
   </ul>
   <p>Certains de ces prestataires peuvent traiter des données hors de l'Union européenne, avec les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne).</p>
@@ -103,7 +106,7 @@
   <p>La création d'un compte est réservée aux personnes de 15 ans et plus. En dessous, l'accord d'un parent est nécessaire, et nous conseillons qu'un adulte crée l'espace familial.</p>
 
   <h3>Vos droits</h3>
-  <p>Conformément au RGPD, vous pouvez accéder à vos données, les corriger, les exporter, les effacer ou vous opposer à leur traitement. Écrivez à <a href="mailto:pilpress31@gmail.com">pilpress31@gmail.com</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+  <p>Conformément au RGPD, vous pouvez accéder à vos données, les corriger, les exporter, les effacer ou vous opposer à leur traitement. Vous pouvez exporter vous-même toutes les données de votre famille depuis l'appli (« Mon compte », puis « Sauvegarder toute la famille ») et supprimer votre compte depuis l'appli. Pour toute autre demande, écrivez à <a href="mailto:pilpress31@gmail.com">pilpress31@gmail.com</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 
   <h3>Modifications</h3>
   <p>Si cette politique change, la date en haut de cette section sera mise à jour, et les changements importants seront signalés dans l'appli.</p>
@@ -111,12 +114,15 @@
 
 <section id="suppression">
   <h2>Supprimer mon compte et mes données</h2>
-  <p>Pour supprimer votre compte Mémoire vive, envoyez un e-mail à <a href="mailto:pilpress31@gmail.com?subject=Mémoire%20vive%20-%20Suppression%20de%20compte">pilpress31@gmail.com</a> depuis l'adresse utilisée pour vous connecter, avec l'objet « Suppression de compte ». Précisez si vous voulez :</p>
+  <h3>Depuis l'appli (le plus simple)</h3>
+  <p>Ouvrez le menu ☰, puis « Mon compte », section « Zone sensible » :</p>
   <ul>
-    <li><strong>supprimer seulement votre compte</strong> : votre adresse e-mail, votre prénom et vos commentaires sont effacés, et l'espace de votre famille reste intact pour les autres membres ;</li>
-    <li><strong>supprimer tout l'espace familial</strong> (réservé à la personne qui l'a créé) : toutes les séances, enregistrements, histoires, photos, commentaires et comptes associés sont effacés définitivement.</li>
+    <li><strong>Supprimer mon compte</strong> : votre adresse e-mail, votre prénom et votre accès sont effacés aussitôt, et l'espace de votre famille reste intact pour les autres membres ;</li>
+    <li><strong>Supprimer tout l'espace familial</strong> (réservé à la personne qui l'a créé) : toutes les séances, enregistrements, histoires, photos, commentaires et l'espace lui-même sont effacés définitivement.</li>
   </ul>
-  <div class="encadre">La suppression est faite sous 30 jours au plus tard, et une confirmation vous est envoyée. Elle est définitive : pensez à télécharger le livre souvenir avant, si vous souhaitez garder une trace des histoires.</div>
+  <h3>Par e-mail</h3>
+  <p>Vous pouvez aussi écrire à <a href="mailto:pilpress31@gmail.com?subject=Mémoire%20vive%20-%20Suppression%20de%20compte">pilpress31@gmail.com</a> depuis l'adresse utilisée pour vous connecter, avec l'objet « Suppression de compte », en précisant l'une des deux options ci-dessus. La suppression est alors faite sous 30 jours au plus tard, et une confirmation vous est envoyée.</p>
+  <div class="encadre">La suppression est définitive. Pour garder une trace des histoires, téléchargez avant le livre souvenir, ou la sauvegarde complète (« Mon compte », puis « Sauvegarder toute la famille »).</div>
   <p class="note">Les achats effectués sur Google Play ou l'App Store restent gérés par ces plateformes (remboursements, historique).</p>
 </section>
 
@@ -131,7 +137,7 @@
   <p>Mémoire vive permet d'enregistrer les souvenirs d'un proche (le « conteur »), de les transcrire et de les organiser en histoires grâce à un service d'intelligence artificielle, de les partager dans un espace familial privé et d'en tirer un livre souvenir au format PDF. Les transcriptions et les histoires sont produites automatiquement : elles peuvent contenir des erreurs, que chacun peut corriger dans l'appli.</p>
 
   <h3>3. Compte et espace familial</h3>
-  <p>L'utilisation nécessite un compte, réservé aux personnes de 15 ans et plus. Chaque compte est personnel. La personne qui crée un espace familial en est responsable et choisit qui elle invite, au moyen d'un code qu'elle ne doit partager qu'avec ses proches.</p>
+  <p>L'utilisation nécessite un compte, réservé aux personnes de 15 ans et plus. Chaque compte est personnel. La personne qui crée un espace familial en est responsable et choisit qui elle invite, au moyen d'un code qu'elle ne doit partager qu'avec ses proches. Elle peut retirer un membre et changer ce code à tout moment.</p>
 
   <h3>4. Accord du conteur et contenus</h3>
   <p>Avant chaque enregistrement, l'utilisateur s'engage à obtenir l'accord du conteur, que l'appli enregistre. Il ne publie que des contenus (voix, photos, textes, commentaires) qu'il a le droit de partager et qui respectent les personnes citées. Les contenus restent la propriété de la famille. L'éditeur ne les utilise que pour faire fonctionner le service : stockage, transcription, mise en forme des histoires, livre souvenir. Ils ne sont jamais vendus ni utilisés à des fins publicitaires.</p>
@@ -143,7 +149,7 @@
   <p>Les achats donnent accès immédiatement à un contenu numérique. Conformément à l'article L221-28 du Code de la consommation, en confirmant l'achat, l'utilisateur demande cette exécution immédiate et renonce à son droit de rétractation. Les demandes de remboursement suivent les règles de Google Play ou de l'App Store ; en cas de problème, écrivez-nous et nous vous aiderons.</p>
 
   <h3>7. Disponibilité et sauvegarde</h3>
-  <p>L'éditeur fait de son mieux pour que le service fonctionne sans interruption, sans pouvoir le garantir. Nous vous conseillons de télécharger régulièrement le livre souvenir, qui reste à vous même si vous quittez le service. Si le service devait un jour s'arrêter, les utilisateurs seraient prévenus au moins trois mois à l'avance pour récupérer leurs livres.</p>
+  <p>L'éditeur fait de son mieux pour que le service fonctionne sans interruption, sans pouvoir le garantir. Nous vous conseillons de télécharger régulièrement le livre souvenir et la sauvegarde complète de la famille (textes, voix et photos), qui restent à vous même si vous quittez le service. Si le service devait un jour s'arrêter, les utilisateurs seraient prévenus au moins trois mois à l'avance pour récupérer leurs données.</p>
 
   <h3>8. Fin d'utilisation</h3>
   <p>Vous pouvez supprimer votre compte à tout moment (voir <a href="#suppression">Supprimer mon compte</a>). L'éditeur peut suspendre un compte en cas d'usage contraire à ces conditions ou à la loi, après en avoir informé l'utilisateur sauf urgence.</p>
@@ -158,7 +164,9 @@
   <h3>Questions fréquentes</h3>
   <p><strong>Je ne reçois pas le code de connexion.</strong> Vérifiez vos courriers indésirables. Si besoin, attendez une minute, puis demandez un nouveau code.</p>
   <p><strong>Mon achat n'est pas pris en compte.</strong> Dans l'appli, ouvrez « Mon offre » puis « Restaurer mes achats ». Si rien ne change, écrivez-nous avec le numéro de commande indiqué dans le reçu Google ou Apple.</p>
-  <p><strong>Comment inviter ma famille ?</strong> Sur l'accueil, menu ⋮ puis « Inviter la famille » : partagez le code à 6 caractères. Chaque proche installe l'appli, se connecte puis choisit « Rejoindre ma famille ».</p>
+  <p><strong>Par où commencer ?</strong> Au premier lancement, un tutoriel vous guide pas à pas pendant la première interview. Vous pouvez le relancer à tout moment : menu ☰ puis « Me guider pas à pas ».</p>
+  <p><strong>Comment inviter ma famille ?</strong> Sur l'accueil, menu ☰ puis « Inviter la famille » : partagez le code à 6 caractères. Chaque proche installe l'appli, se connecte puis choisit « Rejoindre ma famille ».</p>
+  <p><strong>Un enregistrement est inaudible.</strong> L'appli prévient pendant l'interview si elle n'entend presque rien. Après coup, chaque enregistrement peut être supprimé avec la corbeille, dans la séance.</p>
   <p><strong>L'appli fonctionne-t-elle sans réseau ?</strong> Oui pour enregistrer une interview. La transcription, les histoires et le partage se font dès que le téléphone retrouve une connexion.</p>
 </section>
 
